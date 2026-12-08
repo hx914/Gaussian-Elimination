@@ -1,0 +1,13 @@
+threads_per_block,model,block_x,block_y,scaled_residual_error,correctness,details
+32,Row-Based,32,1,5.551394e-22,PASSED,
+32,2D Grid,8,4,5.551394e-22,PASSED,
+64,Row-Based,64,1,5.551394e-22,PASSED,
+64,2D Grid,8,8,5.551394e-22,PASSED,
+128,Row-Based,128,1,5.551394e-22,PASSED,
+128,2D Grid,16,8,5.551394e-22,PASSED,
+256,Row-Based,256,1,5.551394e-22,PASSED,
+256,2D Grid,16,16,5.551394e-22,PASSED,
+512,Row-Based,512,1,5.551394e-22,PASSED,
+512,2D Grid,32,16,5.551394e-22,PASSED,
+1024,Row-Based,1024,1,5.551394e-22,PASSED,
+1024,2D Grid,32,32,5.551394e-22,PASSED,

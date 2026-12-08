@@ -1,0 +1,101 @@
+dataset_id,dataset_name,matrix_size,matrix_path,rhs_source,original_rhs_path,rhs_path,rhs_columns,selected_column,status,details
+1,cage3,5,datasets/vanHeukelum/cage3/cage3.mtx,CONSTRUCTED_AX,,datasets/vanHeukelum/cage3/cage3_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+2,cage4,9,datasets/vanHeukelum/cage4/cage4.mtx,CONSTRUCTED_AX,,datasets/vanHeukelum/cage4/cage4_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+3,Tina_AskCog,11,datasets/Pajek/Tina_AskCog/Tina_AskCog.mtx,CONSTRUCTED_AX,,datasets/Pajek/Tina_AskCog/Tina_AskCog_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+4,LFAT5,14,datasets/Oberwolfach/LFAT5/LFAT5.mtx,ORIGINAL_SINGLE,datasets/Oberwolfach/LFAT5/LFAT5_B.mtx,datasets/Oberwolfach/LFAT5/LFAT5_rhs_prepared.mtx,1.0,1.0,READY,
+5,Hamrle1,32,datasets/Hamrle/Hamrle1/Hamrle1.mtx,ORIGINAL_SINGLE,datasets/Hamrle/Hamrle1/Hamrle1_b.mtx,datasets/Hamrle/Hamrle1/Hamrle1_rhs_prepared.mtx,1.0,1.0,READY,
+6,mesh1e1,48,datasets/Pothen/mesh1e1/mesh1e1.mtx,CONSTRUCTED_AX,,datasets/Pothen/mesh1e1/mesh1e1_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: mesh1e1/mesh1e1_coord.mtx; Rejected RHS: 
+7,bcsstm02,66,datasets/HB/bcsstm02/bcsstm02.mtx,CONSTRUCTED_AX,,datasets/HB/bcsstm02/bcsstm02_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+8,ash85,85,datasets/HB/ash85/ash85.mtx,CONSTRUCTED_AX,,datasets/HB/ash85/ash85_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+9,d_dyn,87,datasets/Grund/d_dyn/d_dyn.mtx,ORIGINAL_SINGLE,datasets/Grund/d_dyn/d_dyn_b.mtx,datasets/Grund/d_dyn/d_dyn_rhs_prepared.mtx,1.0,1.0,READY,
+10,can_96,96,datasets/HB/can_96/can_96.mtx,CONSTRUCTED_AX,,datasets/HB/can_96/can_96_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+11,rotor1,100,datasets/Morandini/rotor1/rotor1.mtx,CONSTRUCTED_AX,,datasets/Morandini/rotor1/rotor1_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+12,mycielskian3,5,datasets/Mycielski/mycielskian3/mycielskian3.mtx,CONSTRUCTED_AX,,datasets/Mycielski/mycielskian3/mycielskian3_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+13,b1_ss,7,datasets/Grund/b1_ss/b1_ss.mtx,ORIGINAL_SINGLE,datasets/Grund/b1_ss/b1_ss_b.mtx,datasets/Grund/b1_ss/b1_ss_rhs_prepared.mtx,1.0,1.0,READY,
+14,Stranke94,10,datasets/Pajek/Stranke94/Stranke94.mtx,CONSTRUCTED_AX,,datasets/Pajek/Stranke94/Stranke94_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: Stranke94/Stranke94_coord.mtx; Rejected RHS: 
+15,mycielskian4,11,datasets/Mycielski/mycielskian4/mycielskian4.mtx,CONSTRUCTED_AX,,datasets/Mycielski/mycielskian4/mycielskian4_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+16,LF10,18,datasets/Oberwolfach/LF10/LF10.mtx,ORIGINAL_SINGLE,datasets/Oberwolfach/LF10/LF10_B.mtx,datasets/Oberwolfach/LF10/LF10_rhs_prepared.mtx,1.0,1.0,READY,
+17,Trefethen_20b,19,datasets/JGD_Trefethen/Trefethen_20b/Trefethen_20b.mtx,CONSTRUCTED_AX,,datasets/JGD_Trefethen/Trefethen_20b/Trefethen_20b_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+18,Trefethen_20,20,datasets/JGD_Trefethen/Trefethen_20/Trefethen_20.mtx,CONSTRUCTED_AX,,datasets/JGD_Trefethen/Trefethen_20/Trefethen_20_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+19,mycielskian5,23,datasets/Mycielski/mycielskian5/mycielskian5.mtx,CONSTRUCTED_AX,,datasets/Mycielski/mycielskian5/mycielskian5_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+20,can_24,24,datasets/HB/can_24/can_24.mtx,CONSTRUCTED_AX,,datasets/HB/can_24/can_24_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+21,rajat11,135,datasets/Rajat/rajat11/rajat11.mtx,CONSTRUCTED_AX,,datasets/Rajat/rajat11/rajat11_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+22,west0156,156,datasets/HB/west0156/west0156.mtx,CONSTRUCTED_AX,,datasets/HB/west0156/west0156_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+23,fs_183_6,183,datasets/HB/fs_183_6/fs_183_6.mtx,CONSTRUCTED_AX,,datasets/HB/fs_183_6/fs_183_6_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+24,tumorAntiAngiogenesis_1,205,datasets/VDOL/tumorAntiAngiogenesis_1/tumorAntiAngiogenesis_1.mtx,ORIGINAL_SINGLE,datasets/VDOL/tumorAntiAngiogenesis_1/tumorAntiAngiogenesis_1_b.mtx,datasets/VDOL/tumorAntiAngiogenesis_1/tumorAntiAngiogenesis_1_rhs_prepared.mtx,1.0,1.0,READY,
+25,nos1,237,datasets/HB/nos1/nos1.mtx,CONSTRUCTED_AX,,datasets/HB/nos1/nos1_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+26,mesh3e1,289,datasets/Pothen/mesh3e1/mesh3e1.mtx,CONSTRUCTED_AX,,datasets/Pothen/mesh3e1/mesh3e1_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: mesh3e1/mesh3e1_coord.mtx; Rejected RHS: 
+27,cz308,308,datasets/CPM/cz308/cz308.mtx,CONSTRUCTED_AX,,datasets/CPM/cz308/cz308_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+28,gre_343,343,datasets/HB/gre_343/gre_343.mtx,CONSTRUCTED_AX,,datasets/HB/gre_343/gre_343_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+29,cage,366,datasets/AG-Monien/cage/cage.mtx,CONSTRUCTED_AX,,datasets/AG-Monien/cage/cage_rhs_prepared.mtx,1.0,1.0,READY,"Auxiliary files: cage/cage_G_01.mtx, cage/cage_G_02.mtx, cage/cage_G_03.mtx, cage/cage_G_04.mtx, cage/cage_G_05.mtx, cage/cage_G_06.mtx, cage/cage_G_07.mtx, cage/cage_G_08.mtx, cage/cage_G_09.mtx, cage/cage_G_10.mtx, cage/cage_G_11.mtx, cage/cage_G_12.mtx, cage/cage_G_13.mtx, cage/cage_G_14.mtx, cage/cage_G_15.mtx, cage/cage_G_16.mtx, cage/cage_G_17.mtx, cage/cage_G_18.mtx, cage/cage_G_19.mtx, cage/cage_G_20.mtx, cage/cage_G_21.mtx, cage/cage_G_22.mtx, cage/cage_G_23.mtx, cage/cage_G_24.mtx, cage/cage_G_25.mtx, cage/cage_G_26.mtx, cage/cage_G_27.mtx, cage/cage_G_28.mtx, cage/cage_G_29.mtx, cage/cage_G_30.mtx, cage/cage_G_31.mtx, cage/cage_G_32.mtx, cage/cage_G_33.mtx, cage/cage_G_34.mtx, cage/cage_G_35.mtx, cage/cage_G_36.mtx, cage/cage_G_37.mtx, cage/cage_G_38.mtx, cage/cage_G_39.mtx, cage/cage_G_40.mtx, cage/cage_G_41.mtx, cage/cage_G_42.mtx, cage/cage_G_43.mtx, cage/cage_G_44.mtx, cage/cage_G_45.mtx; Rejected RHS: "
+30,tumorAntiAngiogenesis_3,410,datasets/VDOL/tumorAntiAngiogenesis_3/tumorAntiAngiogenesis_3.mtx,ORIGINAL_SINGLE,datasets/VDOL/tumorAntiAngiogenesis_3/tumorAntiAngiogenesis_3_b.mtx,datasets/VDOL/tumorAntiAngiogenesis_3/tumorAntiAngiogenesis_3_rhs_prepared.mtx,1.0,1.0,READY,
+31,oscil_dcop_04,430,datasets/Sandia/oscil_dcop_04/oscil_dcop_04.mtx,ORIGINAL_SINGLE,datasets/Sandia/oscil_dcop_04/oscil_dcop_04_b.mtx,datasets/Sandia/oscil_dcop_04/oscil_dcop_04_rhs_prepared.mtx,1.0,1.0,READY,
+32,oscil_dcop_16,430,datasets/Sandia/oscil_dcop_16/oscil_dcop_16.mtx,ORIGINAL_SINGLE,datasets/Sandia/oscil_dcop_16/oscil_dcop_16_b.mtx,datasets/Sandia/oscil_dcop_16/oscil_dcop_16_rhs_prepared.mtx,1.0,1.0,READY,
+33,oscil_dcop_29,430,datasets/Sandia/oscil_dcop_29/oscil_dcop_29.mtx,ORIGINAL_SINGLE,datasets/Sandia/oscil_dcop_29/oscil_dcop_29_b.mtx,datasets/Sandia/oscil_dcop_29/oscil_dcop_29_rhs_prepared.mtx,1.0,1.0,READY,
+34,oscil_dcop_42,430,datasets/Sandia/oscil_dcop_42/oscil_dcop_42.mtx,ORIGINAL_SINGLE,datasets/Sandia/oscil_dcop_42/oscil_dcop_42_b.mtx,datasets/Sandia/oscil_dcop_42/oscil_dcop_42_rhs_prepared.mtx,1.0,1.0,READY,
+35,oscil_dcop_54,430,datasets/Sandia/oscil_dcop_54/oscil_dcop_54.mtx,ORIGINAL_SINGLE,datasets/Sandia/oscil_dcop_54/oscil_dcop_54_b.mtx,datasets/Sandia/oscil_dcop_54/oscil_dcop_54_rhs_prepared.mtx,1.0,1.0,READY,
+36,Trefethen_500,500,datasets/JGD_Trefethen/Trefethen_500/Trefethen_500.mtx,CONSTRUCTED_AX,,datasets/JGD_Trefethen/Trefethen_500/Trefethen_500_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+37,pivtol,102,datasets/MathWorks/pivtol/pivtol.mtx,ORIGINAL_FIRST_COLUMN,datasets/MathWorks/pivtol/pivtol_b.mtx,datasets/MathWorks/pivtol/pivtol_rhs_prepared.mtx,3.0,1.0,READY,
+38,ck104,104,datasets/Bai/ck104/ck104.mtx,CONSTRUCTED_AX,,datasets/Bai/ck104/ck104_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+39,polbooks,105,datasets/Newman/polbooks/polbooks.mtx,CONSTRUCTED_AX,,datasets/Newman/polbooks/polbooks_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+40,breasttissue_10NN,106,datasets/ML_Graph/breasttissue_10NN/breasttissue_10NN.mtx,CONSTRUCTED_AX,,datasets/ML_Graph/breasttissue_10NN/breasttissue_10NN_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: breasttissue_10NN/breasttissue_10NN_label.mtx; Rejected RHS: 
+41,dwt_503,503,datasets/HB/dwt_503/dwt_503.mtx,CONSTRUCTED_AX,,datasets/HB/dwt_503/dwt_503_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+42,dwb512,512,datasets/Bai/dwb512/dwb512.mtx,CONSTRUCTED_AX,,datasets/Bai/dwb512/dwb512_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+43,fs_541_4,541,datasets/HB/fs_541_4/fs_541_4.mtx,CONSTRUCTED_AX,,datasets/HB/fs_541_4/fs_541_4_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+44,bcsstk34,588,datasets/Boeing/bcsstk34/bcsstk34.mtx,CONSTRUCTED_AX,,datasets/Boeing/bcsstk34/bcsstk34_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+45,shl_400,663,datasets/HB/shl_400/shl_400.mtx,CONSTRUCTED_AX,,datasets/HB/shl_400/shl_400_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+46,orbitRaising_2,739,datasets/VDOL/orbitRaising_2/orbitRaising_2.mtx,ORIGINAL_SINGLE,datasets/VDOL/orbitRaising_2/orbitRaising_2_b.mtx,datasets/VDOL/orbitRaising_2/orbitRaising_2_rhs_prepared.mtx,1.0,1.0,READY,
+47,qh768,768,datasets/Bai/qh768/qh768.mtx,CONSTRUCTED_AX,,datasets/Bai/qh768/qh768_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+48,G10,800,datasets/Gset/G10/G10.mtx,CONSTRUCTED_AX,,datasets/Gset/G10/G10_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+49,G19,800,datasets/Gset/G19/G19.mtx,CONSTRUCTED_AX,,datasets/Gset/G19/G19_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+50,G7,800,datasets/Gset/G7/G7.mtx,CONSTRUCTED_AX,,datasets/Gset/G7/G7_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+51,bp_1200,822,datasets/HB/bp_1200/bp_1200.mtx,CONSTRUCTED_AX,,datasets/HB/bp_1200/bp_1200_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+52,can_838,838,datasets/HB/can_838/can_838.mtx,CONSTRUCTED_AX,,datasets/HB/can_838/can_838_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+53,goddardRocketProblem_2,867,datasets/VDOL/goddardRocketProblem_2/goddardRocketProblem_2.mtx,ORIGINAL_SINGLE,datasets/VDOL/goddardRocketProblem_2/goddardRocketProblem_2_b.mtx,datasets/VDOL/goddardRocketProblem_2/goddardRocketProblem_2_rhs_prepared.mtx,1.0,1.0,READY,
+54,cdde2,961,datasets/Bai/cdde2/cdde2.mtx,CONSTRUCTED_AX,,datasets/Bai/cdde2/cdde2_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+55,ex27,974,datasets/FIDAP/ex27/ex27.mtx,CONSTRUCTED_AX,,datasets/FIDAP/ex27/ex27_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+56,G43,1000,datasets/Gset/G43/G43.mtx,CONSTRUCTED_AX,,datasets/Gset/G43/G43_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+57,collins_15NN,1000,datasets/ML_Graph/collins_15NN/collins_15NN.mtx,CONSTRUCTED_AX,,datasets/ML_Graph/collins_15NN/collins_15NN_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: collins_15NN/collins_15NN_label.mtx; Rejected RHS: 
+58,lns_511,511,datasets/HB/lns_511/lns_511.mtx,CONSTRUCTED_AX,,datasets/HB/lns_511/lns_511_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+59,lnsp_511,511,datasets/HB/lnsp_511/lnsp_511.mtx,CONSTRUCTED_AX,,datasets/HB/lnsp_511/lnsp_511_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+60,gre_512,512,datasets/HB/gre_512/gre_512.mtx,CONSTRUCTED_AX,,datasets/HB/gre_512/gre_512_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+61,bcsstk08,1074,datasets/HB/bcsstk08/bcsstk08.mtx,CONSTRUCTED_AX,,datasets/HB/bcsstk08/bcsstk08_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+62,jagmesh7,1138,datasets/HB/jagmesh7/jagmesh7.mtx,CONSTRUCTED_AX,,datasets/HB/jagmesh7/jagmesh7_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+63,fpga_dcop_06,1220,datasets/Sandia/fpga_dcop_06/fpga_dcop_06.mtx,ORIGINAL_SINGLE,datasets/Sandia/fpga_dcop_06/fpga_dcop_06_b.mtx,datasets/Sandia/fpga_dcop_06/fpga_dcop_06_rhs_prepared.mtx,1.0,1.0,READY,
+64,fpga_dcop_27,1220,datasets/Sandia/fpga_dcop_27/fpga_dcop_27.mtx,ORIGINAL_SINGLE,datasets/Sandia/fpga_dcop_27/fpga_dcop_27_b.mtx,datasets/Sandia/fpga_dcop_27/fpga_dcop_27_rhs_prepared.mtx,1.0,1.0,READY,
+65,fpga_dcop_48,1220,datasets/Sandia/fpga_dcop_48/fpga_dcop_48.mtx,ORIGINAL_SINGLE,datasets/Sandia/fpga_dcop_48/fpga_dcop_48_b.mtx,datasets/Sandia/fpga_dcop_48/fpga_dcop_48_rhs_prepared.mtx,1.0,1.0,READY,
+66,jagmesh9,1349,datasets/HB/jagmesh9/jagmesh9.mtx,CONSTRUCTED_AX,,datasets/HB/jagmesh9/jagmesh9_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+67,comsol,1500,datasets/Langemyr/comsol/comsol.mtx,ORIGINAL_SINGLE,datasets/Langemyr/comsol/comsol_b.mtx,datasets/Langemyr/comsol/comsol_rhs_prepared.mtx,1.0,1.0,READY,
+68,filter2D,1668,datasets/Oberwolfach/filter2D/filter2D.mtx,ORIGINAL_SINGLE,datasets/Oberwolfach/filter2D/filter2D_B.mtx,datasets/Oberwolfach/filter2D/filter2D_rhs_prepared.mtx,1.0,1.0,READY,
+69,adder_dcop_15,1813,datasets/Sandia/adder_dcop_15/adder_dcop_15.mtx,CONSTRUCTED_AX,,datasets/Sandia/adder_dcop_15/adder_dcop_15_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+70,adder_dcop_36,1813,datasets/Sandia/adder_dcop_36/adder_dcop_36.mtx,CONSTRUCTED_AX,,datasets/Sandia/adder_dcop_36/adder_dcop_36_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+71,adder_dcop_57,1813,datasets/Sandia/adder_dcop_57/adder_dcop_57.mtx,CONSTRUCTED_AX,,datasets/Sandia/adder_dcop_57/adder_dcop_57_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+72,watt_2,1856,datasets/HB/watt_2/watt_2.mtx,CONSTRUCTED_AX,,datasets/HB/watt_2/watt_2_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+73,G27,2000,datasets/Gset/G27/G27.mtx,CONSTRUCTED_AX,,datasets/Gset/G27/G27_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+74,dataset22mfeatzernike_10NN,2000,datasets/ML_Graph/dataset22mfeatzernike_10NN/dataset22mfeatzernike_10NN.mtx,CONSTRUCTED_AX,,datasets/ML_Graph/dataset22mfeatzernike_10NN/dataset22mfeatzernike_10NN_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: dataset22mfeatzernike_10NN/dataset22mfeatzernike_10NN_label.mtx; Rejected RHS: 
+75,jagmesh2,1009,datasets/HB/jagmesh2/jagmesh2.mtx,CONSTRUCTED_AX,,datasets/HB/jagmesh2/jagmesh2_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+76,bcsstk13,2003,datasets/HB/bcsstk13/bcsstk13.mtx,CONSTRUCTED_AX,,datasets/HB/bcsstk13/bcsstk13_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+77,kineticBatchReactor_1,2052,datasets/VDOL/kineticBatchReactor_1/kineticBatchReactor_1.mtx,ORIGINAL_SINGLE,datasets/VDOL/kineticBatchReactor_1/kineticBatchReactor_1_b.mtx,datasets/VDOL/kineticBatchReactor_1/kineticBatchReactor_1_rhs_prepared.mtx,1.0,1.0,READY,
+78,ex10,2410,datasets/FIDAP/ex10/ex10.mtx,CONSTRUCTED_AX,,datasets/FIDAP/ex10/ex10_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+79,cz2548,2548,datasets/CPM/cz2548/cz2548.mtx,CONSTRUCTED_AX,,datasets/CPM/cz2548/cz2548_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+80,lshp2614,2614,datasets/HB/lshp2614/lshp2614.mtx,CONSTRUCTED_AX,,datasets/HB/lshp2614/lshp2614_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+81,freeFlyingRobot_5,2878,datasets/VDOL/freeFlyingRobot_5/freeFlyingRobot_5.mtx,ORIGINAL_SINGLE,datasets/VDOL/freeFlyingRobot_5/freeFlyingRobot_5_b.mtx,datasets/VDOL/freeFlyingRobot_5/freeFlyingRobot_5_rhs_prepared.mtx,1.0,1.0,READY,
+82,lhr02,2954,datasets/Mallya/lhr02/lhr02.mtx,ORIGINAL_SINGLE,datasets/Mallya/lhr02/lhr02_b.mtx,datasets/Mallya/lhr02/lhr02_rhs_prepared.mtx,1.0,1.0,READY,
+83,lshp3025,3025,datasets/HB/lshp3025/lshp3025.mtx,CONSTRUCTED_AX,,datasets/HB/lshp3025/lshp3025_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+84,bayer09,3083,datasets/Grund/bayer09/bayer09.mtx,ORIGINAL_SINGLE,datasets/Grund/bayer09/bayer09_b.mtx,datasets/Grund/bayer09/bayer09_rhs_prepared.mtx,1.0,1.0,READY,
+85,garon1,3175,datasets/Garon/garon1/garon1.mtx,CONSTRUCTED_AX,,datasets/Garon/garon1/garon1_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+86,dynamicSoaringProblem_5,3271,datasets/VDOL/dynamicSoaringProblem_5/dynamicSoaringProblem_5.mtx,ORIGINAL_SINGLE,datasets/VDOL/dynamicSoaringProblem_5/dynamicSoaringProblem_5_b.mtx,datasets/VDOL/dynamicSoaringProblem_5/dynamicSoaringProblem_5_rhs_prepared.mtx,1.0,1.0,READY,
+87,lshp3466,3466,datasets/HB/lshp3466/lshp3466.mtx,CONSTRUCTED_AX,,datasets/HB/lshp3466/lshp3466_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+88,bcsstm21,3600,datasets/HB/bcsstm21/bcsstm21.mtx,CONSTRUCTED_AX,,datasets/HB/bcsstm21/bcsstm21_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+89,ACTIVSg2000,4000,datasets/TAMU_SmartGridCenter/ACTIVSg2000/ACTIVSg2000.mtx,CONSTRUCTED_AX,,datasets/TAMU_SmartGridCenter/ACTIVSg2000/ACTIVSg2000_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+90,west2021,2021,datasets/HB/west2021/west2021.mtx,CONSTRUCTED_AX,,datasets/HB/west2021/west2021_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+91,poli,4008,datasets/Grund/poli/poli.mtx,ORIGINAL_SINGLE,datasets/Grund/poli/poli_b.mtx,datasets/Grund/poli/poli_rhs_prepared.mtx,1.0,1.0,READY,
+92,viscoplastic1,4326,datasets/Quaglino/viscoplastic1/viscoplastic1.mtx,ORIGINAL_SINGLE,datasets/Quaglino/viscoplastic1/viscoplastic1_b.mtx,datasets/Quaglino/viscoplastic1/viscoplastic1_rhs_prepared.mtx,1.0,1.0,READY,
+93,c-27,4563,datasets/Schenk_IBMNA/c-27/c-27.mtx,ORIGINAL_SINGLE,datasets/Schenk_IBMNA/c-27/c-27_b.mtx,datasets/Schenk_IBMNA/c-27/c-27_rhs_prepared.mtx,1.0,1.0,READY,
+94,optdigits_10NN,5620,datasets/ML_Graph/optdigits_10NN/optdigits_10NN.mtx,CONSTRUCTED_AX,,datasets/ML_Graph/optdigits_10NN/optdigits_10NN_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: optdigits_10NN/optdigits_10NN_label.mtx; Rejected RHS: 
+95,barth4,6019,datasets/Nasa/barth4/barth4.mtx,CONSTRUCTED_AX,,datasets/Nasa/barth4/barth4_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+96,bayer03,6747,datasets/Grund/bayer03/bayer03.mtx,ORIGINAL_SINGLE,datasets/Grund/bayer03/bayer03_b.mtx,datasets/Grund/bayer03/bayer03_rhs_prepared.mtx,1.0,1.0,READY,
+97,TSOPF_RS_b9_c6,7224,datasets/TSOPF/TSOPF_RS_b9_c6/TSOPF_RS_b9_c6.mtx,ORIGINAL_FIRST_COLUMN,datasets/TSOPF/TSOPF_RS_b9_c6/TSOPF_RS_b9_c6_b.mtx,datasets/TSOPF/TSOPF_RS_b9_c6/TSOPF_RS_b9_c6_rhs_prepared.mtx,5.0,1.0,READY,
+98,G65,8000,datasets/Gset/G65/G65.mtx,CONSTRUCTED_AX,,datasets/Gset/G65/G65_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+99,delaunay_n12,4096,datasets/DIMACS10/delaunay_n12/delaunay_n12.mtx,CONSTRUCTED_AX,,datasets/DIMACS10/delaunay_n12/delaunay_n12_rhs_prepared.mtx,1.0,1.0,READY,Auxiliary files: ; Rejected RHS: 
+100,sts4098,4098,datasets/Cannizzo/sts4098/sts4098.mtx,ORIGINAL_SINGLE,datasets/Cannizzo/sts4098/sts4098_b.mtx,datasets/Cannizzo/sts4098/sts4098_rhs_prepared.mtx,1.0,1.0,READY,

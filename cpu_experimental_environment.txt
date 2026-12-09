@@ -1,0 +1,38 @@
+LOCAL COMPUTER EXPERIMENTAL ENVIRONMENT
+==================================================
+
+Operating System: Windows
+Processor: AMD Ryzen 5 7520U with Radeon Graphics
+Physical CPU Cores: 4
+Logical CPU Cores: 8
+Detected RAM: 15.28 GB
+GPU: AMD Radeon Graphics
+
+Programming Language: C++
+Development Environment: Microsoft Visual Studio
+Compiler: Microsoft Visual C++
+Build Configuration: x64 Release
+
+EXPERIMENTAL CONFIGURATION
+==================================================
+
+Implementations:
+- Sequential
+- OpenMP
+- MPI
+
+Sequential Threads: 1
+OpenMP Threads: 1, 2, 4, 8
+MPI Processes: 1, 2, 4, 8
+
+Algorithm: Gaussian Elimination with Partial Pivoting
+Pivot Tolerance: 1e-10
+Repetitions per Configuration: 5
+Timeout per Configuration: 1800 seconds
+
+Dataset Source: SuiteSparse Matrix Collection
+Website: https://sparse.tamu.edu/
+
+Automation Language: Python
+Data Analysis: Pandas, NumPy, SciPy
+Graph Generation: Matplotlib

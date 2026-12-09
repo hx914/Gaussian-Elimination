@@ -1,0 +1,259 @@
+dataset_id,dataset_name,matrix_size,rhs_source,implementation,workers,repetitions,execution_time_seconds,scaled_residual_error,correctness,speedup,status,details
+13,b1_ss,7,ORIGINAL_SINGLE,Sequential,1,5,7.02e-07,2.626039e-18,PASSED,1.0,SUCCESS,
+13,b1_ss,7,ORIGINAL_SINGLE,CUDA,256,5,0.000252877,5.252077e-18,PASSED,0.0027760531800045084,SUCCESS,
+4,LFAT5,14,ORIGINAL_SINGLE,Sequential,1,5,2.225e-06,7.401859e-22,PASSED,1.0,SUCCESS,
+4,LFAT5,14,ORIGINAL_SINGLE,CUDA,256,5,0.000405262,5.551394e-22,PASSED,0.005490275426760959,SUCCESS,
+16,LF10,18,ORIGINAL_SINGLE,Sequential,1,5,6.002e-06,7.907845e-19,PASSED,1.0,SUCCESS,
+16,LF10,18,ORIGINAL_SINGLE,CUDA,256,5,0.000486362,1.502491e-18,PASSED,0.012340602267446881,SUCCESS,
+5,Hamrle1,32,ORIGINAL_SINGLE,Sequential,1,5,1.3898e-05,2.577202e-18,PASSED,1.0,SUCCESS,
+5,Hamrle1,32,ORIGINAL_SINGLE,CUDA,256,5,0.000879093,7.587283e-18,PASSED,0.015809476358019003,SUCCESS,
+9,d_dyn,87,ORIGINAL_SINGLE,Sequential,1,5,0.000134673,2.757372e-19,PASSED,1.0,SUCCESS,
+9,d_dyn,87,ORIGINAL_SINGLE,CUDA,256,5,0.002731772,2.205898e-18,PASSED,0.04929877017554906,SUCCESS,
+37,pivtol,102,ORIGINAL_FIRST_COLUMN,Sequential,1,5,0.000204429,2.763262e-17,PASSED,1.0,SUCCESS,
+37,pivtol,102,ORIGINAL_FIRST_COLUMN,CUDA,256,5,0.003009788,1.842175e-17,PASSED,0.06792139512816185,SUCCESS,
+24,tumorAntiAngiogenesis_1,205,ORIGINAL_SINGLE,Sequential,1,5,0.001401262,0.0,PASSED,1.0,SUCCESS,
+24,tumorAntiAngiogenesis_1,205,ORIGINAL_SINGLE,CUDA,256,5,0.010771677,0.0,PASSED,0.1300876363076984,SUCCESS,
+30,tumorAntiAngiogenesis_3,410,ORIGINAL_SINGLE,Sequential,1,5,0.010302373,8.581691e-23,PASSED,1.0,SUCCESS,
+30,tumorAntiAngiogenesis_3,410,ORIGINAL_SINGLE,CUDA,256,5,0.043144913,6.822445e-23,PASSED,0.23878534649032668,SUCCESS,
+31,oscil_dcop_04,430,ORIGINAL_SINGLE,Sequential,1,5,0.012108736,3.418226e-19,PASSED,1.0,SUCCESS,
+31,oscil_dcop_04,430,ORIGINAL_SINGLE,CUDA,256,5,0.046381434,3.418226e-19,PASSED,0.2610685991295569,SUCCESS,
+32,oscil_dcop_16,430,ORIGINAL_SINGLE,Sequential,1,5,0.01157265,4.107426e-19,PASSED,1.0,SUCCESS,
+32,oscil_dcop_16,430,ORIGINAL_SINGLE,CUDA,256,5,0.046081516,2.060248e-19,PASSED,0.2511343159804031,SUCCESS,
+34,oscil_dcop_42,430,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_42/oscil_dcop_42.mtx
+Matrix Size: 430 x 430
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+"
+34,oscil_dcop_42,430,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_42/oscil_dcop_42.mtx
+Matrix Size: 430 x 430
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+"
+33,oscil_dcop_29,430,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_29/oscil_dcop_29.mtx
+Matrix Size: 430 x 430
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+"
+33,oscil_dcop_29,430,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_29/oscil_dcop_29.mtx
+Matrix Size: 430 x 430
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+"
+35,oscil_dcop_54,430,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_54/oscil_dcop_54.mtx
+Matrix Size: 430 x 430
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+"
+35,oscil_dcop_54,430,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_54/oscil_dcop_54.mtx
+Matrix Size: 430 x 430
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+"
+46,orbitRaising_2,739,ORIGINAL_SINGLE,Sequential,1,5,0.070211372,9.897625e-18,PASSED,1.0,SUCCESS,
+46,orbitRaising_2,739,ORIGINAL_SINGLE,CUDA,256,5,0.135267882,1.452934e-17,PASSED,0.5190542718780796,SUCCESS,
+53,goddardRocketProblem_2,867,ORIGINAL_SINGLE,Sequential,1,5,0.116256531,3.491599e-19,PASSED,1.0,SUCCESS,
+53,goddardRocketProblem_2,867,ORIGINAL_SINGLE,CUDA,256,5,0.194838314,4.300038e-19,PASSED,0.5966820827653024,SUCCESS,
+63,fpga_dcop_06,1220,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_06/fpga_dcop_06.mtx
+Matrix Size: 1220 x 1220
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+"
+63,fpga_dcop_06,1220,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_06/fpga_dcop_06.mtx
+Matrix Size: 1220 x 1220
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+"
+64,fpga_dcop_27,1220,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_27/fpga_dcop_27.mtx
+Matrix Size: 1220 x 1220
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+"
+64,fpga_dcop_27,1220,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_27/fpga_dcop_27.mtx
+Matrix Size: 1220 x 1220
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+"
+65,fpga_dcop_48,1220,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_48/fpga_dcop_48.mtx
+Matrix Size: 1220 x 1220
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+"
+65,fpga_dcop_48,1220,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_48/fpga_dcop_48.mtx
+Matrix Size: 1220 x 1220
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+"
+67,comsol,1500,ORIGINAL_SINGLE,Sequential,1,5,0.787245927,8.233027e-16,PASSED,1.0,SUCCESS,
+67,comsol,1500,ORIGINAL_SINGLE,CUDA,256,5,0.688680291,8.435074e-16,PASSED,1.143122487006093,SUCCESS,
+68,filter2D,1668,ORIGINAL_SINGLE,Sequential,1,5,0.810807092,5.433981e-16,PASSED,1.0,SUCCESS,
+68,filter2D,1668,ORIGINAL_SINGLE,CUDA,256,5,0.882281766,5.121896e-16,PASSED,0.9189888346848143,SUCCESS,
+77,kineticBatchReactor_1,2052,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/VDOL/kineticBatchReactor_1/kineticBatchReactor_1.mtx
+Matrix Size: 2052 x 2052
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+"
+77,kineticBatchReactor_1,2052,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/VDOL/kineticBatchReactor_1/kineticBatchReactor_1.mtx
+Matrix Size: 2052 x 2052
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+"
+81,freeFlyingRobot_5,2878,ORIGINAL_SINGLE,Sequential,1,5,6.761946357,2.016902e-24,PASSED,1.0,SUCCESS,
+81,freeFlyingRobot_5,2878,ORIGINAL_SINGLE,CUDA,256,5,3.424361929,2.016902e-24,PASSED,1.9746587823369066,SUCCESS,
+82,lhr02,2954,ORIGINAL_SINGLE,Sequential,1,5,6.799634171,5.78288e-18,PASSED,1.0,SUCCESS,
+82,lhr02,2954,ORIGINAL_SINGLE,CUDA,256,5,3.73277026,5.78288e-18,PASSED,1.8216053218876642,SUCCESS,
+84,bayer09,3083,ORIGINAL_SINGLE,Sequential,1,5,7.982940253,1.790002e-27,PASSED,1.0,SUCCESS,
+84,bayer09,3083,ORIGINAL_SINGLE,CUDA,256,5,4.264312527,3.208181e-27,PASSED,1.8720345196218773,SUCCESS,
+86,dynamicSoaringProblem_5,3271,ORIGINAL_SINGLE,Sequential,1,5,9.692078715,4.653386e-21,PASSED,1.0,SUCCESS,
+86,dynamicSoaringProblem_5,3271,ORIGINAL_SINGLE,CUDA,256,5,4.990611387,4.476454e-21,PASSED,1.9420623974543099,SUCCESS,
+91,poli,4008,ORIGINAL_SINGLE,Sequential,1,5,18.984415943,0.0,PASSED,1.0,SUCCESS,
+91,poli,4008,ORIGINAL_SINGLE,CUDA,256,5,7.766641537,0.0,PASSED,2.4443533092854777,SUCCESS,
+100,sts4098,4098,ORIGINAL_SINGLE,Sequential,1,5,20.340006741,3.715215e-18,PASSED,1.0,SUCCESS,
+100,sts4098,4098,ORIGINAL_SINGLE,CUDA,256,5,8.888069523,2.998421e-18,PASSED,2.288461705701714,SUCCESS,
+92,viscoplastic1,4326,ORIGINAL_SINGLE,Sequential,1,5,24.199091402,3.58048e-19,PASSED,1.0,SUCCESS,
+92,viscoplastic1,4326,ORIGINAL_SINGLE,CUDA,256,5,10.338364477,5.728768e-19,PASSED,2.340707899768506,SUCCESS,
+93,c-27,4563,ORIGINAL_SINGLE,Sequential,1,5,28.885177777,3.069587e-19,PASSED,1.0,SUCCESS,
+93,c-27,4563,ORIGINAL_SINGLE,CUDA,256,5,12.168494378,1.604806e-19,PASSED,2.3737676067158224,SUCCESS,
+96,bayer03,6747,ORIGINAL_SINGLE,Sequential,1,5,98.380795278,4.040975e-26,PASSED,1.0,SUCCESS,
+96,bayer03,6747,ORIGINAL_SINGLE,CUDA,256,5,36.175314716,3.01817e-26,PASSED,2.719556030136957,SUCCESS,
+97,TSOPF_RS_b9_c6,7224,ORIGINAL_FIRST_COLUMN,Sequential,1,5,118.024427171,2.990847e-18,PASSED,1.0,SUCCESS,
+97,TSOPF_RS_b9_c6,7224,ORIGINAL_FIRST_COLUMN,CUDA,256,5,40.376138175,2.79851e-18,PASSED,2.9231232234111504,SUCCESS,

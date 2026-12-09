@@ -1,0 +1,397 @@
+dataset_id,dataset_name,matrix_size,rhs_source,implementation,workers,repetitions,execution_time_seconds,scaled_residual_error,correctness,speedup,status,details,session_id,record_source
+1,cage3,5,CONSTRUCTED_AX,Sequential,1,5,3.45e-07,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+1,cage3,5,CONSTRUCTED_AX,CUDA,256,5,0.000194234,,PASSED,0.001776208078915123,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+12,mycielskian3,5,CONSTRUCTED_AX,Sequential,1,5,4.84e-07,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+12,mycielskian3,5,CONSTRUCTED_AX,CUDA,256,5,0.000192053,,PASSED,0.002520137670330586,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+13,b1_ss,7,ORIGINAL_SINGLE,Sequential,1,5,7.02e-07,2.626039e-18,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+13,b1_ss,7,ORIGINAL_SINGLE,CUDA,256,5,0.000252877,5.252077e-18,PASSED,0.0027760531800045084,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+2,cage4,9,CONSTRUCTED_AX,Sequential,1,5,9.32e-07,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+2,cage4,9,CONSTRUCTED_AX,CUDA,256,5,0.000257071,,PASSED,0.0036254575584177134,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+14,Stranke94,10,CONSTRUCTED_AX,Sequential,1,5,1.192e-06,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+14,Stranke94,10,CONSTRUCTED_AX,CUDA,256,5,0.000292151,,PASSED,0.004080081875468508,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+3,Tina_AskCog,11,CONSTRUCTED_AX,Sequential,1,5,1.778e-06,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+3,Tina_AskCog,11,CONSTRUCTED_AX,CUDA,256,5,0.000325474,,PASSED,0.005462801944241321,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+15,mycielskian4,11,CONSTRUCTED_AX,Sequential,1,5,2.8274e-05,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+15,mycielskian4,11,CONSTRUCTED_AX,CUDA,256,5,0.000336871,,PASSED,0.08393123777350975,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+4,LFAT5,14,ORIGINAL_SINGLE,Sequential,1,5,2.225e-06,7.401859e-22,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+4,LFAT5,14,ORIGINAL_SINGLE,CUDA,256,5,0.000405262,5.551394e-22,PASSED,0.005490275426760959,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+16,LF10,18,ORIGINAL_SINGLE,Sequential,1,5,6.002e-06,7.907845e-19,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+16,LF10,18,ORIGINAL_SINGLE,CUDA,256,5,0.000486362,1.502491e-18,PASSED,0.012340602267446881,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+17,Trefethen_20b,19,CONSTRUCTED_AX,Sequential,1,5,3.921e-06,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+17,Trefethen_20b,19,CONSTRUCTED_AX,CUDA,256,5,0.000450569,,PASSED,0.008702329720864063,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+18,Trefethen_20,20,CONSTRUCTED_AX,Sequential,1,5,4.696e-06,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+18,Trefethen_20,20,CONSTRUCTED_AX,CUDA,256,5,0.000489268,,PASSED,0.009598011723636127,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+19,mycielskian5,23,CONSTRUCTED_AX,Sequential,1,5,5.838e-06,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+19,mycielskian5,23,CONSTRUCTED_AX,CUDA,256,5,0.000598786,,PASSED,0.009749726947523822,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+20,can_24,24,CONSTRUCTED_AX,Sequential,1,5,7.075e-06,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+20,can_24,24,CONSTRUCTED_AX,CUDA,256,5,0.000625963,,PASSED,0.011302584977067334,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+5,Hamrle1,32,ORIGINAL_SINGLE,Sequential,1,5,1.3898e-05,2.577202e-18,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+5,Hamrle1,32,ORIGINAL_SINGLE,CUDA,256,5,0.000879093,7.587283e-18,PASSED,0.015809476358019003,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+6,mesh1e1,48,CONSTRUCTED_AX,Sequential,1,5,2.0552e-05,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+6,mesh1e1,48,CONSTRUCTED_AX,CUDA,256,5,0.001120889,,PASSED,0.01833544623954736,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+7,bcsstm02,66,CONSTRUCTED_AX,Sequential,1,5,5.6956e-05,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+7,bcsstm02,66,CONSTRUCTED_AX,CUDA,256,5,0.001682483,,PASSED,0.03385234798806288,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+8,ash85,85,CONSTRUCTED_AX,Sequential,1,5,0.000116003,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+8,ash85,85,CONSTRUCTED_AX,CUDA,256,5,0.002428316,,PASSED,0.047770965558024577,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+9,d_dyn,87,ORIGINAL_SINGLE,Sequential,1,5,0.000134673,2.757372e-19,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+9,d_dyn,87,ORIGINAL_SINGLE,CUDA,256,5,0.002731772,2.205898e-18,PASSED,0.04929877017554906,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+10,can_96,96,CONSTRUCTED_AX,Sequential,1,5,0.00018072,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+10,can_96,96,CONSTRUCTED_AX,CUDA,256,5,0.002794805,,PASSED,0.06466282978597791,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+11,rotor1,100,CONSTRUCTED_AX,Sequential,1,5,0.000174663,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+11,rotor1,100,CONSTRUCTED_AX,CUDA,256,5,0.002856322,,PASSED,0.06114961828533338,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+37,pivtol,102,ORIGINAL_FIRST_COLUMN,Sequential,1,5,0.000204429,2.763262e-17,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+37,pivtol,102,ORIGINAL_FIRST_COLUMN,CUDA,256,5,0.003009788,1.842175e-17,PASSED,0.06792139512816185,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+38,ck104,104,CONSTRUCTED_AX,Sequential,1,5,0.000187292,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+38,ck104,104,CONSTRUCTED_AX,CUDA,256,5,0.003109541,,PASSED,0.060231397495643255,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+39,polbooks,105,CONSTRUCTED_AX,Sequential,1,5,0.000190411,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+39,polbooks,105,CONSTRUCTED_AX,CUDA,256,5,0.003222947,,PASSED,0.059079780089464705,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+40,breasttissue_10NN,106,CONSTRUCTED_AX,Sequential,1,5,0.000183939,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+40,breasttissue_10NN,106,CONSTRUCTED_AX,CUDA,256,5,0.003535369,,PASSED,0.05202823241364621,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+21,rajat11,135,CONSTRUCTED_AX,Sequential,1,5,0.000467147,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+21,rajat11,135,CONSTRUCTED_AX,CUDA,256,5,0.00430542,,PASSED,0.10850207412981777,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+22,west0156,156,CONSTRUCTED_AX,Sequential,1,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+22,west0156,156,CONSTRUCTED_AX,CUDA,256,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+23,fs_183_6,183,CONSTRUCTED_AX,Sequential,1,5,0.000945598,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+23,fs_183_6,183,CONSTRUCTED_AX,CUDA,256,5,0.007463382,,PASSED,0.12669832523646785,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+24,tumorAntiAngiogenesis_1,205,ORIGINAL_SINGLE,Sequential,1,5,0.001401262,0.0,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+24,tumorAntiAngiogenesis_1,205,ORIGINAL_SINGLE,CUDA,256,5,0.010771677,0.0,PASSED,0.1300876363076984,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+25,nos1,237,CONSTRUCTED_AX,Sequential,1,5,0.001957116,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+25,nos1,237,CONSTRUCTED_AX,CUDA,256,5,0.013030722,,PASSED,0.1501924452075641,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+26,mesh3e1,289,CONSTRUCTED_AX,Sequential,1,5,0.003712867,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+26,mesh3e1,289,CONSTRUCTED_AX,CUDA,256,5,0.019680144,,PASSED,0.1886605606137841,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+27,cz308,308,CONSTRUCTED_AX,Sequential,1,5,0.003994963,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+27,cz308,308,CONSTRUCTED_AX,CUDA,256,5,0.022987418,,PASSED,0.17378911367949196,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+28,gre_343,343,CONSTRUCTED_AX,Sequential,1,5,0.00625723,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+28,gre_343,343,CONSTRUCTED_AX,CUDA,256,5,0.028929561,,PASSED,0.21629190985649593,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+29,cage,366,CONSTRUCTED_AX,Sequential,1,5,0.006937962,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+29,cage,366,CONSTRUCTED_AX,CUDA,256,5,0.033801614,,PASSED,0.20525534668255782,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+30,tumorAntiAngiogenesis_3,410,ORIGINAL_SINGLE,Sequential,1,5,0.010302373,8.581691e-23,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+30,tumorAntiAngiogenesis_3,410,ORIGINAL_SINGLE,CUDA,256,5,0.043144913,6.822445e-23,PASSED,0.23878534649032668,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+31,oscil_dcop_04,430,ORIGINAL_SINGLE,Sequential,1,5,0.012108736,3.418226e-19,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+31,oscil_dcop_04,430,ORIGINAL_SINGLE,CUDA,256,5,0.046381434,3.418226e-19,PASSED,0.2610685991295569,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+32,oscil_dcop_16,430,ORIGINAL_SINGLE,Sequential,1,5,0.01157265,4.107426e-19,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+32,oscil_dcop_16,430,ORIGINAL_SINGLE,CUDA,256,5,0.046081516,2.060248e-19,PASSED,0.2511343159804031,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+33,oscil_dcop_29,430,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_29/oscil_dcop_29.mtx
+Matrix Size: 430 x 430
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+33,oscil_dcop_29,430,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_29/oscil_dcop_29.mtx
+Matrix Size: 430 x 430
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+34,oscil_dcop_42,430,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_42/oscil_dcop_42.mtx
+Matrix Size: 430 x 430
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+34,oscil_dcop_42,430,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_42/oscil_dcop_42.mtx
+Matrix Size: 430 x 430
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+35,oscil_dcop_54,430,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_54/oscil_dcop_54.mtx
+Matrix Size: 430 x 430
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+35,oscil_dcop_54,430,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/oscil_dcop_54/oscil_dcop_54.mtx
+Matrix Size: 430 x 430
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+36,Trefethen_500,500,CONSTRUCTED_AX,Sequential,1,5,0.018423328,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+36,Trefethen_500,500,CONSTRUCTED_AX,CUDA,256,5,0.061561331,,PASSED,0.29926786345798795,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+41,dwt_503,503,CONSTRUCTED_AX,Sequential,1,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+41,dwt_503,503,CONSTRUCTED_AX,CUDA,256,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+58,lns_511,511,CONSTRUCTED_AX,Sequential,1,5,0.019801459,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+58,lns_511,511,CONSTRUCTED_AX,CUDA,256,5,0.063995145,,PASSED,0.3094212693791068,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+59,lnsp_511,511,CONSTRUCTED_AX,Sequential,1,5,0.020165598,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+59,lnsp_511,511,CONSTRUCTED_AX,CUDA,256,5,0.064158693,,PASSED,0.3143081172180362,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+42,dwb512,512,CONSTRUCTED_AX,Sequential,1,5,0.020875627,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+42,dwb512,512,CONSTRUCTED_AX,CUDA,256,5,0.07041067,,PASSED,0.29648385677909334,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+60,gre_512,512,CONSTRUCTED_AX,Sequential,1,5,0.02202943,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+60,gre_512,512,CONSTRUCTED_AX,CUDA,256,5,0.071146701,,PASSED,0.3096338929334193,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+43,fs_541_4,541,CONSTRUCTED_AX,Sequential,1,5,0.024426467,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+43,fs_541_4,541,CONSTRUCTED_AX,CUDA,256,5,0.071754075,,PASSED,0.3404192305454429,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+44,bcsstk34,588,CONSTRUCTED_AX,Sequential,1,5,0.030826603,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+44,bcsstk34,588,CONSTRUCTED_AX,CUDA,256,5,0.092415874,,PASSED,0.3335639394591453,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+45,shl_400,663,CONSTRUCTED_AX,Sequential,1,5,0.075297084,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+45,shl_400,663,CONSTRUCTED_AX,CUDA,256,5,0.11476012,,PASSED,0.6561258736920108,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+46,orbitRaising_2,739,ORIGINAL_SINGLE,Sequential,1,5,0.070211372,9.897625e-18,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+46,orbitRaising_2,739,ORIGINAL_SINGLE,CUDA,256,5,0.135267882,1.452934e-17,PASSED,0.5190542718780796,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+47,qh768,768,CONSTRUCTED_AX,Sequential,1,5,0.117997819,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+47,qh768,768,CONSTRUCTED_AX,CUDA,256,5,0.17302941,,PASSED,0.6819523860134529,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+48,G10,800,CONSTRUCTED_AX,Sequential,1,5,0.081756135,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+48,G10,800,CONSTRUCTED_AX,CUDA,256,5,0.188666239,,PASSED,0.4333373868760907,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+49,G19,800,CONSTRUCTED_AX,Sequential,1,5,0.078366423,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+49,G19,800,CONSTRUCTED_AX,CUDA,256,5,0.189154396,,PASSED,0.4142987139458287,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+50,G7,800,CONSTRUCTED_AX,Sequential,1,5,0.079327201,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+50,G7,800,CONSTRUCTED_AX,CUDA,256,5,0.189012374,,PASSED,0.41969316252278804,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+51,bp_1200,822,CONSTRUCTED_AX,Sequential,1,5,0.089337541,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+51,bp_1200,822,CONSTRUCTED_AX,CUDA,256,5,0.172134958,,PASSED,0.5189970825101081,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+52,can_838,838,CONSTRUCTED_AX,Sequential,1,5,0.090058081,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+52,can_838,838,CONSTRUCTED_AX,CUDA,256,5,0.177958795,,PASSED,0.506061422814197,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+53,goddardRocketProblem_2,867,ORIGINAL_SINGLE,Sequential,1,5,0.116256531,3.491599e-19,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+53,goddardRocketProblem_2,867,ORIGINAL_SINGLE,CUDA,256,5,0.194838314,4.300038e-19,PASSED,0.5966820827653024,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+54,cdde2,961,CONSTRUCTED_AX,Sequential,1,5,0.142385488,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+54,cdde2,961,CONSTRUCTED_AX,CUDA,256,5,0.251254913,,PASSED,0.566697328620993,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+55,ex27,974,CONSTRUCTED_AX,Sequential,1,5,0.232841089,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+55,ex27,974,CONSTRUCTED_AX,CUDA,256,5,0.249614184,,PASSED,0.9328039187067991,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+56,G43,1000,CONSTRUCTED_AX,Sequential,1,5,0.163659684,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+56,G43,1000,CONSTRUCTED_AX,CUDA,256,5,0.271579048,,PASSED,0.6026226441444776,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+57,collins_15NN,1000,CONSTRUCTED_AX,Sequential,1,5,0.158122042,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+57,collins_15NN,1000,CONSTRUCTED_AX,CUDA,256,5,0.27115009,,PASSED,0.5831531975519535,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+75,jagmesh2,1009,CONSTRUCTED_AX,Sequential,1,5,0.169174215,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+75,jagmesh2,1009,CONSTRUCTED_AX,CUDA,256,5,0.275920285,,PASSED,0.6131271392387841,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+61,bcsstk08,1074,CONSTRUCTED_AX,Sequential,1,5,0.197332864,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+61,bcsstk08,1074,CONSTRUCTED_AX,CUDA,256,5,0.308675956,,PASSED,0.6392880953772765,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+62,jagmesh7,1138,CONSTRUCTED_AX,Sequential,1,5,0.377086911,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+62,jagmesh7,1138,CONSTRUCTED_AX,CUDA,256,5,0.365503131,,PASSED,1.0316926970455966,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+63,fpga_dcop_06,1220,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_06/fpga_dcop_06.mtx
+Matrix Size: 1220 x 1220
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+63,fpga_dcop_06,1220,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_06/fpga_dcop_06.mtx
+Matrix Size: 1220 x 1220
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+64,fpga_dcop_27,1220,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_27/fpga_dcop_27.mtx
+Matrix Size: 1220 x 1220
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+64,fpga_dcop_27,1220,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_27/fpga_dcop_27.mtx
+Matrix Size: 1220 x 1220
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+65,fpga_dcop_48,1220,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_48/fpga_dcop_48.mtx
+Matrix Size: 1220 x 1220
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+65,fpga_dcop_48,1220,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/Sandia/fpga_dcop_48/fpga_dcop_48.mtx
+Matrix Size: 1220 x 1220
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+66,jagmesh9,1349,CONSTRUCTED_AX,Sequential,1,5,0.410225544,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+66,jagmesh9,1349,CONSTRUCTED_AX,CUDA,256,5,0.592912117,,PASSED,0.6918825442051136,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+67,comsol,1500,ORIGINAL_SINGLE,Sequential,1,5,0.787245927,8.233027e-16,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+67,comsol,1500,ORIGINAL_SINGLE,CUDA,256,5,0.688680291,8.435074e-16,PASSED,1.143122487006093,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+68,filter2D,1668,ORIGINAL_SINGLE,Sequential,1,5,0.810807092,5.433981e-16,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+68,filter2D,1668,ORIGINAL_SINGLE,CUDA,256,5,0.882281766,5.121896e-16,PASSED,0.9189888346848143,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+69,adder_dcop_15,1813,CONSTRUCTED_AX,Sequential,1,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+69,adder_dcop_15,1813,CONSTRUCTED_AX,CUDA,256,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+70,adder_dcop_36,1813,CONSTRUCTED_AX,Sequential,1,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+70,adder_dcop_36,1813,CONSTRUCTED_AX,CUDA,256,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+71,adder_dcop_57,1813,CONSTRUCTED_AX,Sequential,1,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+71,adder_dcop_57,1813,CONSTRUCTED_AX,CUDA,256,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+72,watt_2,1856,CONSTRUCTED_AX,Sequential,1,5,1.448159667,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+72,watt_2,1856,CONSTRUCTED_AX,CUDA,256,5,1.112933122,,PASSED,1.301209963450077,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+73,G27,2000,CONSTRUCTED_AX,Sequential,1,5,1.836357739,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+73,G27,2000,CONSTRUCTED_AX,CUDA,256,5,1.330188046,,PASSED,1.3805249148961305,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+74,dataset22mfeatzernike_10NN,2000,CONSTRUCTED_AX,Sequential,1,5,1.641483029,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+74,dataset22mfeatzernike_10NN,2000,CONSTRUCTED_AX,CUDA,256,5,1.339564878,,PASSED,1.2253852396091263,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+76,bcsstk13,2003,CONSTRUCTED_AX,Sequential,1,5,1.666712553,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+76,bcsstk13,2003,CONSTRUCTED_AX,CUDA,256,5,1.441232795,,PASSED,1.1564492278986755,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+90,west2021,2021,CONSTRUCTED_AX,Sequential,1,5,1.902618393,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+90,west2021,2021,CONSTRUCTED_AX,CUDA,256,5,1.426251954,,PASSED,1.3339987985040125,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+77,kineticBatchReactor_1,2052,ORIGINAL_SINGLE,Sequential,1,5,,,FAILED,,FAILED,"
+========== SEQUENTIAL GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/VDOL/kineticBatchReactor_1/kineticBatchReactor_1.mtx
+Matrix Size: 2052 x 2052
+Number of Threads: 1
+
+Status: Computation Failed
+
+Execution Time: N/A
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+77,kineticBatchReactor_1,2052,ORIGINAL_SINGLE,CUDA,256,5,,,FAILED,,FAILED,"
+========== CUDA GAUSSIAN ELIMINATION ==========
+
+Dataset: /content/Gaussian-Elimination/datasets/VDOL/kineticBatchReactor_1/kineticBatchReactor_1.mtx
+Matrix Size: 2052 x 2052
+Threads per Block: 256
+Execution Model: Row-Based
+
+Status: Computation Failed
+
+Execution Time: N/A
+Scaled Residual Error: inf
+Correctness Check: FAILED
+
+
+",CUDA_Run_20261208_095918,ORIGINAL_CSV
+78,ex10,2410,CONSTRUCTED_AX,Sequential,1,5,3.589252475,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+78,ex10,2410,CONSTRUCTED_AX,CUDA,256,5,2.195088465,,PASSED,1.6351288488958462,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+79,cz2548,2548,CONSTRUCTED_AX,Sequential,1,5,4.199865826,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+79,cz2548,2548,CONSTRUCTED_AX,CUDA,256,5,2.466459043,,PASSED,1.7027916348011298,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+80,lshp2614,2614,CONSTRUCTED_AX,Sequential,1,5,4.708483263,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+80,lshp2614,2614,CONSTRUCTED_AX,CUDA,256,5,2.692906065,,PASSED,1.748476608299369,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+81,freeFlyingRobot_5,2878,ORIGINAL_SINGLE,Sequential,1,5,6.761946357,2.016902e-24,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+81,freeFlyingRobot_5,2878,ORIGINAL_SINGLE,CUDA,256,5,3.424361929,2.016902e-24,PASSED,1.9746587823369066,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+82,lhr02,2954,ORIGINAL_SINGLE,Sequential,1,5,6.799634171,5.78288e-18,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+82,lhr02,2954,ORIGINAL_SINGLE,CUDA,256,5,3.73277026,5.78288e-18,PASSED,1.8216053218876642,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+83,lshp3025,3025,CONSTRUCTED_AX,Sequential,1,5,7.768621756,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+83,lshp3025,3025,CONSTRUCTED_AX,CUDA,256,5,4.055865281,,PASSED,1.915404289287586,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+84,bayer09,3083,ORIGINAL_SINGLE,Sequential,1,5,7.982940253,1.790002e-27,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+84,bayer09,3083,ORIGINAL_SINGLE,CUDA,256,5,4.264312527,3.208181e-27,PASSED,1.8720345196218773,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+85,garon1,3175,CONSTRUCTED_AX,Sequential,1,5,9.107886741,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+85,garon1,3175,CONSTRUCTED_AX,CUDA,256,5,4.648596806,,PASSED,1.9592765561522438,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+86,dynamicSoaringProblem_5,3271,ORIGINAL_SINGLE,Sequential,1,5,9.692078715,4.653386e-21,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+86,dynamicSoaringProblem_5,3271,ORIGINAL_SINGLE,CUDA,256,5,4.990611387,4.476454e-21,PASSED,1.9420623974543099,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+87,lshp3466,3466,CONSTRUCTED_AX,Sequential,1,5,11.987443588,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+87,lshp3466,3466,CONSTRUCTED_AX,CUDA,256,5,5.654877668,,PASSED,2.1198413638255915,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+88,bcsstm21,3600,CONSTRUCTED_AX,Sequential,1,5,13.756384946,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+88,bcsstm21,3600,CONSTRUCTED_AX,CUDA,256,5,5.420771647,,PASSED,2.5377171077872562,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+89,ACTIVSg2000,4000,CONSTRUCTED_AX,Sequential,1,5,18.83583236,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+89,ACTIVSg2000,4000,CONSTRUCTED_AX,CUDA,256,5,7.155335749,,PASSED,2.6324176839126547,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+91,poli,4008,ORIGINAL_SINGLE,Sequential,1,5,18.984415943,0.0,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+91,poli,4008,ORIGINAL_SINGLE,CUDA,256,5,7.766641537,0.0,PASSED,2.4443533092854777,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+99,delaunay_n12,4096,CONSTRUCTED_AX,Sequential,1,5,21.608430106,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+99,delaunay_n12,4096,CONSTRUCTED_AX,CUDA,256,5,8.17801515,,PASSED,2.642258507677135,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+100,sts4098,4098,ORIGINAL_SINGLE,Sequential,1,5,20.340006741,3.715215e-18,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+100,sts4098,4098,ORIGINAL_SINGLE,CUDA,256,5,8.888069523,2.998421e-18,PASSED,2.288461705701714,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+92,viscoplastic1,4326,ORIGINAL_SINGLE,Sequential,1,5,24.199091402,3.58048e-19,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+92,viscoplastic1,4326,ORIGINAL_SINGLE,CUDA,256,5,10.338364477,5.728768e-19,PASSED,2.340707899768506,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+93,c-27,4563,ORIGINAL_SINGLE,Sequential,1,5,28.885177777,3.069587e-19,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+93,c-27,4563,ORIGINAL_SINGLE,CUDA,256,5,12.168494378,1.604806e-19,PASSED,2.3737676067158224,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+94,optdigits_10NN,5620,CONSTRUCTED_AX,Sequential,1,5,54.521300217,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+94,optdigits_10NN,5620,CONSTRUCTED_AX,CUDA,256,5,21.028189861,,PASSED,2.5927719208070354,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+95,barth4,6019,CONSTRUCTED_AX,Sequential,1,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+95,barth4,6019,CONSTRUCTED_AX,CUDA,256,5,,,FAILED,,FAILED,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+96,bayer03,6747,ORIGINAL_SINGLE,Sequential,1,5,98.380795278,4.040975e-26,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+96,bayer03,6747,ORIGINAL_SINGLE,CUDA,256,5,36.175314716,3.01817e-26,PASSED,2.719556030136957,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+97,TSOPF_RS_b9_c6,7224,ORIGINAL_FIRST_COLUMN,Sequential,1,5,118.024427171,2.990847e-18,PASSED,1.0,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+97,TSOPF_RS_b9_c6,7224,ORIGINAL_FIRST_COLUMN,CUDA,256,5,40.376138175,2.79851e-18,PASSED,2.9231232234111504,SUCCESS,,CUDA_Run_20261208_095918,ORIGINAL_CSV
+98,G65,8000,CONSTRUCTED_AX,Sequential,1,5,159.371240543,,PASSED,1.0,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT
+98,G65,8000,CONSTRUCTED_AX,CUDA,256,5,48.971412879,,PASSED,3.2543729325673967,SUCCESS,Recovered from original console output; residual and original diagnostic details unavailable,CUDA_Run_20261208_151553_413383,RECOVERED_CONSOLE_OUTPUT

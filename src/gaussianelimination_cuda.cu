@@ -207,7 +207,7 @@ int main(int argc, char** argv) {
         }
         if(!valid) { cerr << "Invalid matrix input\n"; return 1; }
     }
-    vector<double> ar(n * n), br(n), column(n);  // results and pivot buffer
+    vector<double> ar(n * n), br(n), column(n);  
 
     const size_t aBytes = a.size() * sizeof(double);
     const size_t bBytes = b.size() * sizeof(double);
@@ -219,7 +219,6 @@ int main(int argc, char** argv) {
     double elapsed = 0.0;
     bool success = true;
     for (int r = 0; r < repeat && success; ++r) {
-        // Include initial transfer in solve timing.
         auto start = chrono::steady_clock::now();
         CUDA_CHECK(cudaMemcpy(da, a.data(), aBytes, cudaMemcpyHostToDevice));
         CUDA_CHECK(cudaMemcpy(db, b.data(), bBytes, cudaMemcpyHostToDevice));
@@ -229,7 +228,6 @@ int main(int argc, char** argv) {
             int count = n - k;
             copyColumn << <blocksFor(count), THREADS >> > (da, dcol, n, k);
             CUDA_CHECK(cudaGetLastError());
-            // only (n - k) values are transferred, not the whole matrix
             CUDA_CHECK(cudaMemcpy(column.data(), dcol, count * sizeof(double),
                 cudaMemcpyDeviceToHost));
             int offset = 0;

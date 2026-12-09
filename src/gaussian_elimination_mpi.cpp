@@ -99,7 +99,6 @@ bool eliminate(vector<double>& a, vector<double>& b, int n, int rank, int size, 
     return true;
 }
 
-// Verify against the original, unmodified system using scaled infinity residual.
 double residual(const vector<double>& a, const vector<double>& b, const vector<double>& x, int n) {
     double rn = 0, an = 0, bn = 0, xn = 0;
     for (double v : x) { if (!isfinite(v)) return numeric_limits<double>::infinity(); xn = max(xn, fabs(v)); }
@@ -114,7 +113,6 @@ double residual(const vector<double>& a, const vector<double>& b, const vector<d
     return scale == 0 ? rn : rn / scale;
 }
 
-// Read Matrix Market coordinate files; expand symmetric storage.
 void readMatrix(const string& path, vector<double>& values, int& rows, int& cols) {
     ifstream in(path);
     string line, banner, object, format, field, symmetry;

@@ -17,9 +17,6 @@ using namespace std;
 
 const double TOL = 1e-10;
 
-// pivotTest = false: diagonally dominant matrix (normal benchmark)
-// pivotTest = true : general random matrix (forces row swaps)
-// The exact solution is x[i] = (i % 10) + 1
 void generateSystem(vector<double>& a, vector<double>& b, int n, bool pivotTest) {
     mt19937_64 rng(202609);
     uniform_real_distribution<double> dist(-1.0, 1.0);
@@ -59,11 +56,10 @@ double maxAbsError(const vector<double>& x) {
 
 bool solve(vector<double>& a, vector<double>& b, vector<double>& x, int n, bool spmd) {
     for (int k = 0; k < n; ++k) {
-        const double startAbs = fabs(a[k * n + k]);  // read-only in the region
+        const double startAbs = fabs(a[k * n + k]);  
         int pivot = k;
         double pivotAbs = startAbs;
 
-        // SPMD region with a worksharing loop for the pivot search
 #pragma omp parallel
         {
             int localPivot = k;
@@ -78,7 +74,6 @@ bool solve(vector<double>& a, vector<double>& b, vector<double>& x, int n, bool 
             }
 #pragma omp critical
             {
-                // equal values: keep the smallest row index, like sequential
                 if (localAbs > pivotAbs ||
                     (localAbs == pivotAbs && localPivot < pivot)) {
                     pivotAbs = localAbs;
@@ -88,7 +83,6 @@ bool solve(vector<double>& a, vector<double>& b, vector<double>& x, int n, bool 
         }
         if (!isfinite(pivotAbs) || pivotAbs <= TOL) return false;
 
-        // swapping one row is small work, so it stays serial
         if (pivot != k) {
             swap_ranges(a.begin() + k * n, a.begin() + (k + 1) * n,
                 a.begin() + pivot * n);
@@ -122,7 +116,6 @@ bool solve(vector<double>& a, vector<double>& b, vector<double>& x, int n, bool 
     return true;
 }
 
-// Verify against the original, unmodified system using scaled infinity residual.
 double residual(const vector<double>& a, const vector<double>& b, const vector<double>& x, int n) {
     double rn = 0, an = 0, bn = 0, xn = 0;
     for (double v : x) { if (!isfinite(v)) return numeric_limits<double>::infinity(); xn = max(xn, fabs(v)); }
@@ -137,7 +130,6 @@ double residual(const vector<double>& a, const vector<double>& b, const vector<d
     return scale == 0 ? rn : rn / scale;
 }
 
-// Read Matrix Market coordinate files; expand symmetric storage.
 void readMatrix(const string& path, vector<double>& values, int& rows, int& cols) {
     ifstream in(path);
     string line, banner, object, format, field, symmetry;
@@ -227,9 +219,9 @@ int main(int argc, char** argv) {
     double elapsed = 0.0;
     bool success = true;
     for (int r = 0; r < repeat && success; ++r) {
-        vector<double> ar = a, br = b;  // fresh copy for every run
+        vector<double> ar = a, br = b; 
         auto start = chrono::steady_clock::now();
-        success = solve(ar, br, x, n, spmd);  // elimination + back substitution
+        success = solve(ar, br, x, n, spmd);  
         elapsed += chrono::duration<double>(chrono::steady_clock::now() - start).count();
     }
     double maxError = success && !manual && !dataset ? maxAbsError(x) : -1.0;

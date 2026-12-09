@@ -424,3 +424,35 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Gaussian Elimination Project
+*.exe
+x64/
+x86/
+*.dll
+*.lib
+
+# Python virtual environments
+.venv/
+venv/
+*.pyo
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Temporary benchmark results
+results/benchmark_test.csv
+results/cuda_benchmark_test.csv
+
+# Local credentials
+.env.*
+!.env.example
+
+
+# Local backup and accidental files
+/README_backup.md
+/scripts/plot_results_backup.py
+/tatus --short
+/results/cpu_model_test/
+
+/results/benchmark_backup_*.csv

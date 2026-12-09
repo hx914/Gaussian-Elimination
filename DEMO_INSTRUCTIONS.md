@@ -1,934 +1,405 @@
-# Gaussian Elimination — Presentation & Live Demo Commands
+﻿# Gaussian Elimination: Sequential and Parallel Computing
 
-# Part A — Visual Studio
+## 1. Project Overview
 
-## A1. Sequential — gaussian_elimination_sequential.cpp
+This project implements Gaussian Elimination with Partial Pivoting using four computing approaches:
 
-### Default Benchmark
+- Sequential C++
 
-Run without Command Arguments.
+- OpenMP
 
-### Normal Benchmark
+- MPI
 
-```text
-1000 5
-```
+- CUDA
 
-### Pivot Test
+The experiments evaluate execution time, speedup, scalability, efficiency, numerical correctness and parallel model optimization using real-world datasets.
 
-```text
-1000 5 pivot
-```
+## 2. GitHub Repository
 
-### Built-in Example
+https://github.com/hx914/Gaussian-Elimination
 
-```text
-demo
-```
+The repository contains the source code, external datasets, prepared RHS vectors, automation scripts and experimental results.
 
-### Manual Input
+The repository is private. Authorized GitHub access is required to download the datasets.
 
-```text
-manual
-```
+## 3. Dataset Information
 
-### Real Dataset
+Dataset source: SuiteSparse Matrix Collection
 
-```text
-dataset LFAT5.mtx LFAT5_B.mtx 5
-```
+https://sparse.tamu.edu/
 
-### Quick Live Demo
+A total of 100 external coefficient matrices are used.
 
-```text
-1000 1
-```
+- 29 datasets use their original single-column RHS.
 
-## A2. OpenMP — gaussian_elimination_openmp.cpp
+- 2 datasets use the first column of their original multi-column RHS.
 
-### Normal Benchmark
+- 69 datasets use constructed RHS vectors.
 
-```text
-1000 5
-```
+For datasets without a suitable RHS, b = Ax is calculated using a predefined solution vector with repeating values from 1 to 10.
 
-### Pivot Test
+The original coefficient matrices are preserved.
 
-```text
-1000 5 pivot
-```
+The constructed solution vector differs from an all-ones vector.
 
-### Built-in Example
+Large datasets are excluded from the submission ZIP and can be downloaded automatically from GitHub.
 
-```text
-demo
-```
+## 4. Project Structure
 
-### Manual Input
+    LIM HUI XIN_DCS2_G3/
 
-```text
-manual
-```
+    |
 
-### Real Dataset
+    |-- gaussian_elimination_sequential/
 
-```text
-dataset LFAT5.mtx LFAT5_B.mtx 5
-```
+    |-- gaussian_elimination_openmp/
 
-### Parallel Loop
+    |-- gaussian_elimination_mpi/
 
-```text
-1000 5
-```
+    |-- gaussianelimination_cuda/
 
-### SPMD
+    |-- datasets/
 
-```text
-1000 5 normal spmd
-```
+    |-- scripts/
 
-### Real Dataset — SPMD
+    |-- results/
 
-```text
-dataset LFAT5.mtx LFAT5_B.mtx 5 spmd
-```
+    |-- graphs/
 
-### Quick Live Demo
+    |-- README.md
 
-```text
-1000 1
-```
+## 5. Software Requirements
 
-## A3. MPI — gaussian_elimination_mpi.cpp
+### CPU Implementations
 
-### Normal Benchmark
+- Windows
 
-```text
-1000 5
-```
+- Microsoft Visual Studio
 
-### Pivot Test
+- C++ compiler
 
-```text
-1000 5 pivot
-```
+- OpenMP support
 
-### Built-in Example
+- Microsoft MPI SDK
 
-```text
-demo
-```
+- Microsoft MPI Runtime
 
-### Manual Input
+### CUDA Implementation
 
-```text
-manual
-```
+- NVIDIA CUDA-capable GPU
 
-### Real Dataset
+- NVIDIA CUDA Toolkit
 
-```text
-dataset LFAT5.mtx LFAT5_B.mtx 5
-```
+- CUDA compiler (nvcc)
 
-### Cyclic
+- Google Colab GPU runtime, if a local GPU is unavailable
 
-```text
-1000 5
-```
+### Python Automation
 
-### Sectioned
+- Python 3
 
-```text
-1000 5 normal sectioned
-```
+- Git
 
-### Real Dataset — Sectioned
+- NumPy
 
-```text
-dataset LFAT5.mtx LFAT5_B.mtx 5 sectioned
-```
+- SciPy
 
-### Quick Live Demo
+- Pandas
 
-```text
-1000 1
-```
+- Matplotlib
 
-## A4. Matrix Sizes — Run Separately
+- Requests
 
-```text
-250 5
-500 5
-1000 5
-2000 5
-4000 5
-8000 5
-```
+Install the Python dependencies using:
 
-## A5. Manual Input Example
+    py -m pip install numpy scipy pandas matplotlib requests
 
-```text
-3
-0 2 1 7
-1 1 1 6
-2 1 3 13
-```
+For Google Colab or Linux:
 
-Expected Solution:
+    python -m pip install numpy scipy pandas matplotlib requests
 
-```text
-1 2 3
-```
+## 6. Automatic Dataset Download
 
-## A6. OpenMP Scalability — Thread Counts
+Open PowerShell in the project root directory.
 
-```text
-1
-2
-4
-8
-```
+Download the required datasets:
 
-## A7. MPI Scalability — Process Counts
+    py scripts/run_experiment.py --mode download
 
-```text
-1
-2
-4
-8
-```
+Verify dataset availability:
 
----
+    py scripts/download_from_github.py --check
 
-# Part B — PowerShell / Visual Studio Terminal
+Expected availability:
 
-## B1. Working Directory
+    Required files: 200
 
-```powershell
-cd "D:\Gaussian-Elimination"
-```
+    Available files: 200
 
-## B2. Executable Paths
+    Missing files: 0
 
-```powershell
-$project = "D:\Gaussian Elimination"
+    Status: PASSED
 
-$seq = "$project\gaussian_elimination_sequential\x64\Release\gaussian_elimination_sequential.exe"
+The download script retrieves the required coefficient matrices and prepared RHS files from GitHub.
 
-$omp = "$project\gaussian_elimination_openmp\x64\Release\gaussian_elimination_openmp.exe"
+Existing non-empty dataset files are skipped to avoid unnecessary downloads.
 
-$mpi = "$project\gaussian_elimination_mpi\x64\Release\gaussian_elimination_mpi.exe"
+GitHub authentication is required for private repository access.
 
-$env:OMP_DYNAMIC = "FALSE"
-```
+## 7. Compilation Instructions
 
-## B3. Sequential — Normal Benchmark
+### 7.1 Sequential
 
-```powershell
-& $seq 1000 5
-```
+Open the Sequential Visual Studio solution.
 
-## B4. OpenMP — Normal Benchmark
+Select Release and x64.
 
-```powershell
-$env:OMP_NUM_THREADS = "4"
+Build the solution using Build Solution.
 
-& $omp 1000 5
-```
+### 7.2 OpenMP
 
-## B5. MPI — Normal Benchmark
+Open the OpenMP Visual Studio solution.
 
-```powershell
-mpiexec -n 4 $mpi 1000 5
-```
+Select Release and x64.
 
-## B6. Built-in Example
+Ensure OpenMP Support is enabled under the C/C++ project properties.
 
-### Sequential
+Build the solution.
 
-```powershell
-& $seq demo
-```
+### 7.3 MPI
+
+Install Microsoft MPI SDK and Microsoft MPI Runtime.
+
+Open the MPI Visual Studio solution.
+
+Select Release and x64.
+
+Configure the MPI include directory:
+
+    C:\Program Files (x86)\Microsoft SDKs\MPI\Include
+
+Configure the MPI library directory:
+
+    C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64
+
+Add msmpi.lib to the linker dependencies.
+
+Adjust these paths if Microsoft MPI is installed elsewhere.
+
+Build the solution.
+
+### 7.4 CUDA
+
+The CUDA implementation can be compiled using the NVIDIA CUDA compiler.
+
+For Google Colab, select a GPU runtime and ensure that nvcc is available.
+
+From the submission project root, create the bin directory:
+
+    mkdir -p bin
+
+Compile the CUDA implementation:
+
+    nvcc -O3 -std=c++17 gaussianelimination_cuda/gaussianelimination_cuda.cu -o bin/gaussian_elimination_cuda
+
+Compile the sequential baseline using the sequential C++ source file:
+
+    g++ -O3 -std=c++17 gaussian_elimination_sequential/gaussian_elimination_sequential.cpp -o bin/gaussian_elimination_sequential
+
+The CUDA benchmark scripts expect these executables inside the bin directory.
+
+The GPU architecture flag may be adjusted according to the available GPU.
+
+## 8. Automated Benchmark Execution
+
+Compile the required executables before running the benchmark scripts.
+
+### 8.1 CPU Compatibility Test
+
+    py scripts/run_experiment.py --mode cpu --limit 3
+
+### 8.2 Full CPU Benchmark
+
+    py scripts/run_experiment.py --mode cpu
+
+The CPU benchmark evaluates:
+
+- Sequential
+
+- OpenMP with 1, 2, 4 and 8 threads
+
+- MPI with 1, 2, 4 and 8 processes
+
+Each configuration uses five repetitions.
+
+The complete experiment contains 900 configurations across 100 datasets.
+
+### 8.3 CUDA Compatibility Test
+
+    python scripts/run_experiment.py --mode cuda --limit 3
+
+### 8.4 Full CUDA Benchmark
+
+    python scripts/run_experiment.py --mode cuda
+
+The CUDA benchmark evaluates the sequential baseline and CUDA implementation on the GPU experimental platform.
+
+The complete experiment contains 200 configurations across 100 datasets.
+
+Each configuration uses five repetitions.
+
+Existing benchmark results should be backed up before starting a new experiment.
+
+Resume scripts may skip configurations already recorded in their output files.
+
+## 9. Parallel Model Optimization
 
 ### OpenMP
 
-```powershell
-& $omp demo
-```
+- Parallel Loop
+
+- SPMD
 
 ### MPI
 
-```powershell
-mpiexec -n 4 $mpi demo
-```
+- Cyclic Row Distribution
 
-## B7. Manual Input
+- Sectioned Row Distribution
 
-### Sequential
+### CUDA
 
-```powershell
-& $seq manual
-```
+- Row-Based
 
-### OpenMP
+- 2D Grid
 
-```powershell
-& $omp manual
-```
+CUDA configuration experiments evaluate:
 
-### MPI
+- 32 threads per block
 
-```powershell
-mpiexec -n 4 $mpi manual
-```
+- 64 threads per block
 
-## B8. Sequential — All Matrix Sizes
+- 128 threads per block
 
-```powershell
-foreach ($n in @(250,500,1000,2000,4000,8000)) {
-    & $seq $n 5
-}
-```
+- 256 threads per block
 
-## B9. OpenMP — All Matrix Sizes
+- 512 threads per block
 
-```powershell
-$env:OMP_NUM_THREADS = "4"
+- 1024 threads per block
 
-foreach ($n in @(250,500,1000,2000,4000,8000)) {
-    & $omp $n 5
-}
-```
+The CUDA optimization experiments use pivtol, comsol and bayer09.
 
-## B10. MPI — All Matrix Sizes
+CUDA thread configuration testing is performed on a single GPU and does not represent multi-GPU scalability.
 
-```powershell
-foreach ($n in @(250,500,1000,2000,4000,8000)) {
-    mpiexec -n 4 $mpi $n 5
-}
-```
+## 10. CPU Model Comparison
 
-## B11. Pivot Test
+Check the required files and executables:
 
-### Sequential
+    py scripts/run_cpu_model_comparison.py --check
 
-```powershell
-& $seq 1000 5 pivot
-```
+Run the compatibility test:
 
-### OpenMP
+    py scripts/run_cpu_model_comparison.py --test
 
-```powershell
-$env:OMP_NUM_THREADS = "4"
+Run the full model comparison:
 
-& $omp 1000 5 pivot
-```
+    py scripts/run_cpu_model_comparison.py
 
-### MPI
+The model comparison evaluates OpenMP and MPI using selected datasets.
 
-```powershell
-mpiexec -n 4 $mpi 1000 5 pivot
-```
+## 11. Performance Metrics
 
-## B12. OpenMP — Scalability
+Execution time is measured in seconds.
 
-```powershell
-foreach ($t in @(1,2,4,8)) {
-    $env:OMP_NUM_THREADS = "$t"
-    & $omp 1000 5
-}
-```
+Speedup:
 
-## B13. MPI — Scalability
+    Speedup = Sequential Time / Parallel Time
 
-```powershell
-foreach ($p in @(1,2,4,8)) {
-    mpiexec -n $p $mpi 1000 5
-}
-```
+Efficiency:
 
-## B14. Real Dataset Selection
+    Efficiency (%) = Speedup / Number of Workers * 100
 
-### Small Dataset — LFAT5 (14 x 14)
+OpenMP workers represent threads.
 
-```powershell
-$d = Import-Csv datasets\rhs_preparation_all.csv |
-Where-Object { $_.dataset_name -eq "LFAT5" }
+MPI workers represent processes.
 
-$A = Join-Path (Get-Location).Path $d.matrix_path
-$b = Join-Path (Get-Location).Path $d.rhs_path
-```
+CUDA threads per block are configuration parameters and are not treated as the total number of GPU workers for efficiency calculations.
 
-### Medium Dataset — comsol (1500 x 1500)
+CPU and CUDA speedup calculations use their respective sequential baselines because the experiments are conducted on different computing platforms.
 
-```powershell
-$d = Import-Csv datasets\rhs_preparation_all.csv |
-Where-Object { $_.dataset_name -eq "comsol" }
+## 12. Numerical Correctness
 
-$A = Join-Path (Get-Location).Path $d.matrix_path
-$b = Join-Path (Get-Location).Path $d.rhs_path
-```
+Numerical correctness is evaluated using the scaled residual error.
 
-### Large Dataset — bayer09 (3083 x 3083)
+Failed computations are retained in the benchmark results.
 
-```powershell
-$d = Import-Csv datasets\rhs_preparation_all.csv |
-Where-Object { $_.dataset_name -eq "bayer09" }
+Failed datasets are excluded from valid execution-time and speedup comparisons.
 
-$A = Join-Path (Get-Location).Path $d.matrix_path
-$b = Join-Path (Get-Location).Path $d.rhs_path
-```
+A failed computation does not necessarily establish that a matrix is mathematically singular.
 
-### Display Dataset Paths
+Numerical rank, conditioning and pivot tolerance may affect the computation.
 
-```powershell
-$A
-$b
-```
+## 13. Failed Dataset Diagnosis
 
-### Display Visual Studio Dataset Arguments
+Run the diagnostic script:
 
-```powershell
-"dataset `"$A`" `"$b`" 5"
-```
+    py scripts/diagnose_failed_datasets.py --results results/benchmark_results.csv --output results/cpu_failed_diagnostics.csv
 
-## B15. Sequential — Real Dataset
+This script investigates numerical properties of failed datasets.
 
-```powershell
-& $seq dataset $A $b 5
-```
+The diagnosis may require additional memory and computation time.
 
-## B16. OpenMP — Real Dataset
+## 14. Results and Graph Generation
 
-```powershell
-$env:OMP_NUM_THREADS = "4"
+Check the required input files:
 
-& $omp dataset $A $b 5
-```
+    py scripts/plot_results_final.py --check
 
-## B17. MPI — Real Dataset
+Generate the final analysis:
 
-```powershell
-mpiexec -n 4 $mpi dataset $A $b 5
-```
+    py scripts/plot_results_final.py
 
-## B18. OpenMP — Real Dataset Scalability
+The plotting scripts use the benchmark CSV files to generate performance tables and graphs.
 
-```powershell
-foreach ($t in @(1,2,4,8)) {
-    $env:OMP_NUM_THREADS = "$t"
-    & $omp dataset $A $b 5
-}
-```
+The results include execution time, speedup, scalability, efficiency and parallel model comparisons where experimental data is available.
 
-## B19. MPI — Real Dataset Scalability
+The final analysis requires the corresponding benchmark result files.
 
-```powershell
-foreach ($p in @(1,2,4,8)) {
-    mpiexec -n $p $mpi dataset $A $b 5
-}
-```
+## 15. Experimental Environment
 
-## B20. OpenMP — Model Comparison
+The CPU implementations are evaluated on a Windows computing platform.
 
-### Parallel Loop
+The CUDA implementation is evaluated using an NVIDIA GPU through Google Colab.
 
-```powershell
-$env:OMP_NUM_THREADS = "4"
+Experimental environment information is provided in the results directory.
 
-& $omp dataset $A $b 5
-```
+Performance comparisons should consider the differences between the CPU and GPU experimental platforms.
 
-### SPMD
+## 16. Experimental Limitations
 
-```powershell
-$env:OMP_NUM_THREADS = "4"
+- CPU and CUDA experiments use different computing environments.
 
-& $omp dataset $A $b 5 spmd
-```
+- Some external matrices cannot be solved successfully under the implemented numerical criteria.
 
-## B21. MPI — Model Comparison
+- Constructed RHS vectors use repeating values from 1 to 10.
 
-### Cyclic
+- CUDA thread configuration testing uses a single GPU.
 
-```powershell
-mpiexec -n 4 $mpi dataset $A $b 5
-```
+- Part of the CUDA benchmark data was recovered from recorded console output. Unavailable residual values are not fabricated.
 
-### Sectioned
+- Existing dataset availability checks do not independently verify the contents of every local file.
 
-```powershell
-mpiexec -n 4 $mpi dataset $A $b 5 sectioned
-```
+## 17. Submission Information
 
-## B22. Quick Live Demo — Real Dataset
+Group Leader: LIM HUI XIN
 
-```powershell
-& $seq dataset $A $b 1
+Programme: DCS2
 
-$env:OMP_NUM_THREADS = "4"
+Group: G3
 
-& $omp dataset $A $b 1
+The submission excludes large external datasets, compiled executables, temporary build files and cache directories.
 
-mpiexec -n 4 $mpi dataset $A $b 1
-```
+The required datasets can be retrieved using the automated GitHub download script.
 
----
 
-# Part C — Google Colab CUDA
 
-## C1. GPU Check
 
-```python
-!nvidia-smi
-```
-
-## C2. Clone GitHub Repository
-
-```python
-import os
-import subprocess
-from google.colab import userdata
-
-os.environ["GH_TOKEN"] = userdata.get("GITHUB_TOKEN")
-
-subprocess.run([
-    "git", "-c",
-    "credential.helper=!f() { echo username=x-access-token; echo password=$GH_TOKEN; }; f",
-    "clone",
-    "https://github.com/hx914/Gaussian-Elimination.git",
-    "/content/Gaussian-Elimination"
-], check=True)
-```
-
-## C3. Working Directory
-
-```python
-%cd /content/Gaussian-Elimination
-
-!mkdir -p bin
-```
-
-## C4. Python Libraries
-
-```python
-!pip install numpy scipy pandas matplotlib requests
-```
-
-## C5. Compile Sequential
-
-```python
-!g++ -O3 -std=c++17 src/gaussian_elimination_sequential.cpp -o bin/gaussian_elimination_sequential
-```
-
-## C6. Compile CUDA — gaussianelimination_cuda.cu
-
-```python
-!nvcc -O3 -std=c++17 -arch=sm_75 src/gaussianelimination_cuda.cu -o bin/gaussian_elimination_cuda
-```
-
-## C7. Sequential — Normal Benchmark
-
-```python
-!./bin/gaussian_elimination_sequential 1000 5
-```
-
-## C8. CUDA — Normal Benchmark
-
-```python
-!./bin/gaussian_elimination_cuda 1000 5
-```
-
-## C9. CUDA — Built-in Example
-
-```python
-!./bin/gaussian_elimination_cuda demo
-```
-
-## C10. CUDA — Manual Input
-
-```python
-!printf "3\n0 2 1 7\n1 1 1 6\n2 1 3 13\n" | ./bin/gaussian_elimination_cuda manual
-```
-
-## C11. CUDA — All Matrix Sizes
-
-```python
-for n in [250,500,1000,2000,4000,8000]:
-    !./bin/gaussian_elimination_sequential {n} 5
-    !./bin/gaussian_elimination_cuda {n} 5
-```
-
-## C12. CUDA — Pivot Test
-
-```python
-!./bin/gaussian_elimination_cuda 1000 5 pivot
-```
-
-## C13. CUDA — Normal Model Comparison
-
-### Row-Based
-
-```python
-!./bin/gaussian_elimination_cuda 1000 5 normal
-```
-
-### 2D Grid
-
-```python
-!./bin/gaussian_elimination_cuda 1000 5 normal 2d
-```
-
-## C14. Real Dataset Selection
-
-### Small Dataset — LFAT5 (14 x 14)
-
-```python
-import pandas as pd
-
-df = pd.read_csv("datasets/rhs_preparation_all.csv")
-
-d = df[df["dataset_name"] == "LFAT5"].iloc[0]
-
-A = d["matrix_path"].replace("\\", "/")
-b = d["rhs_path"].replace("\\", "/")
-```
-
-### Medium Dataset — comsol (1500 x 1500)
-
-```python
-d = df[df["dataset_name"] == "comsol"].iloc[0]
-
-A = d["matrix_path"].replace("\\", "/")
-b = d["rhs_path"].replace("\\", "/")
-```
-
-### Large Dataset — bayer09 (3083 x 3083)
-
-```python
-d = df[df["dataset_name"] == "bayer09"].iloc[0]
-
-A = d["matrix_path"].replace("\\", "/")
-b = d["rhs_path"].replace("\\", "/")
-```
-
-## C15. Sequential — Real Dataset
-
-```python
-!./bin/gaussian_elimination_sequential dataset "{A}" "{b}" 5
-```
-
-## C16. CUDA — Real Dataset
-
-```python
-!./bin/gaussian_elimination_cuda dataset "{A}" "{b}" 5
-```
-
-## C17. CUDA — Real Dataset Model Comparison
-
-### Row-Based
-
-```python
-!./bin/gaussian_elimination_cuda dataset "{A}" "{b}" 5
-```
-
-### 2D Grid
-
-```python
-!./bin/gaussian_elimination_cuda dataset "{A}" "{b}" 5 2d
-```
-
-## C18. CUDA — Thread Configuration Tuning
-
-### Check Source Files
-
-```python
-!ls src/tuning
-```
-
-### Compile
-
-```python
-from pathlib import Path
-import subprocess
-
-Path("bin/tuning").mkdir(parents=True, exist_ok=True)
-
-for t in [32,64,128,256,512,1024]:
-    subprocess.run([
-        "nvcc", "-O3", "-std=c++17", "-arch=sm_75",
-        f"src/tuning/gaussian_cuda_{t}.cu",
-        "-o", f"bin/tuning/gaussian_cuda_{t}"
-    ], check=True)
-```
-
-### Row-Based
-
-```python
-for t in [32,64,128,256,512,1024]:
-    !./bin/tuning/gaussian_cuda_{t} dataset "{A}" "{b}" 5
-```
-
-### 2D Grid
-
-```python
-for t in [32,64,128,256,512,1024]:
-    !./bin/tuning/gaussian_cuda_{t} dataset "{A}" "{b}" 5 2d
-```
-
-## C19. Quick Live Demo
-
-```python
-!./bin/gaussian_elimination_sequential dataset "{A}" "{b}" 1
-
-!./bin/gaussian_elimination_cuda dataset "{A}" "{b}" 1
-
-!./bin/gaussian_elimination_cuda dataset "{A}" "{b}" 1 2d
-```
-
----
-
-# Part D — Automated Benchmark
-
-## D1. CPU Benchmark — Working Directory
-
-```powershell
-cd "D:\Gaussian-Elimination"
-```
-
-## D2. Fresh Live Demo Folder
-
-```powershell
-$demo = "D:\Gaussian-Elimination-LiveDemo-$(Get-Date -Format 'yyyyMMdd_HHmmss')"
-
-git clone "D:\Gaussian-Elimination" $demo
-
-cd $demo
-
-if (Test-Path results\benchmark_results.csv) {
-    Rename-Item results\benchmark_results.csv benchmark_results_archived.csv
-}
-
-if (Test-Path results\benchmark_test.csv) {
-    Rename-Item results\benchmark_test.csv benchmark_test_archived.csv
-}
-```
-
-## D3. CPU — 3 Datasets (27 Configurations)
-
-```powershell
-py -u scripts\run_benchmark_resume.py --limit 3
-```
-
-## D4. CPU — 100 Datasets (900 Configurations)
-
-```powershell
-py -u scripts\run_benchmark_resume.py
-```
-
-## D5. CPU — Resume Benchmark
-
-```powershell
-py -u scripts\run_benchmark_resume.py
-```
-
-## D6. CPU — Benchmark Progress
-
-```powershell
-$cpu = Import-Csv results\benchmark_results.csv
-
-"Completed: $($cpu.Count) / 900"
-
-$cpu | Group-Object status | Select-Object Name, Count
-```
-
-## D7. CPU — Results Backup
-
-```powershell
-Copy-Item results\benchmark_results.csv "results\benchmark_backup_$(Get-Date -Format 'yyyyMMdd_HHmmss').csv"
-```
-
-## D8. CPU — Model Comparison Preflight
-
-```powershell
-py scripts\run_cpu_model_comparison.py --check
-```
-
-## D9. CPU — Model Comparison Test
-
-```powershell
-py -u scripts\run_cpu_model_comparison.py --test
-```
-
-## D10. CPU — Full Model Comparison
-
-```powershell
-py -u scripts\run_cpu_model_comparison.py
-```
-
-## D11. CUDA — Google Drive Backup
-
-```python
-from google.colab import drive
-from pathlib import Path
-import os
-
-drive.mount("/content/drive")
-
-backup = Path("/content/drive/MyDrive/Gaussian-Elimination")
-
-backup.mkdir(parents=True, exist_ok=True)
-
-os.environ["CUDA_BACKUP_DIR"] = str(backup)
-```
-
-## D12. CUDA — 3 Datasets (6 Configurations)
-
-```python
-!python -u scripts/run_cuda_benchmark_resume.py --limit 3
-```
-
-## D13. CUDA — 100 Datasets (200 Configurations)
-
-```python
-!python -u scripts/run_cuda_benchmark_resume.py
-```
-
-## D14. CUDA — Resume Benchmark
-
-```python
-!python -u scripts/run_cuda_benchmark_resume.py --run-folder CUDA_RUN_FOLDER_NAME
-```
-
----
-
-# Part E — Results and Graphs
-
-## E1. Dataset Count
-
-```powershell
-cd "D:\Gaussian-Elimination"
-
-$datasets = Import-Csv datasets\rhs_preparation_all.csv
-
-"Total Datasets: $($datasets.Count)"
-
-$datasets | Group-Object rhs_source | Select-Object Name, Count
-```
-
-## E2. Display All 100 Datasets
-
-```powershell
-Import-Csv datasets\rhs_preparation_all.csv |
-Select-Object dataset_id,dataset_name,matrix_size,rhs_source,status |
-Format-Table -AutoSize
-```
-
-## E3. Dataset Validation Results
-
-```powershell
-Import-Csv datasets\rhs_validation_results.csv |
-Format-Table -AutoSize
-```
-
-## E4. CPU Benchmark Results
-
-```powershell
-$cpu = Import-Csv results\benchmark_results.csv
-
-"Total Configurations: $($cpu.Count)"
-
-$cpu | Group-Object implementation,status |
-Select-Object Name, Count
-```
-
-## E5. CUDA Benchmark Results
-
-```powershell
-$cuda = Import-Csv results\cuda_benchmark_results_merged.csv
-
-"Total Configurations: $($cuda.Count)"
-
-$cuda | Group-Object implementation,status |
-Select-Object Name, Count
-```
-
-## E6. Failed Dataset Diagnosis
-
-```powershell
-py scripts\diagnose_failed_datasets.py --results results/benchmark_results.csv --output results/cpu_failed_diagnostics.csv
-```
-
-## E7. Graph Generation Preflight
-
-```powershell
-py scripts\plot_results_final.py --check
-```
-
-## E8. Generate Final Tables and Graphs
-
-```powershell
-py scripts\plot_results_final.py
-```
-
-## E9. Open Results Folder
-
-```powershell
-explorer results
-```
-
-## E10. Open Graphs Folder
-
-```powershell
-explorer graphs
-```
-
-```powershell
-explorer results\final_analysis\graphs
-```
-
----
-
-# Part F — Quick Presentation Reference
-
-| Demonstration | Section |
-|---|---|
-| Visual Studio Sequential | A1 |
-| Visual Studio OpenMP | A2 |
-| Visual Studio MPI | A3 |
-| Normal Matrix Sizes | A4 |
-| Manual Input Example | A5 |
-| OpenMP Thread Counts | A6 |
-| MPI Process Counts | A7 |
-| PowerShell Normal Benchmark | B3-B5 |
-| Built-in Example | B6 |
-| Manual Input | B7 |
-| All Matrix Sizes | B8-B10 |
-| Pivot Test | B11 |
-| Normal Scalability | B12-B13 |
-| Real Dataset Selection | B14 |
-| Real Dataset Execution | B15-B17 |
-| Real Dataset Scalability | B18-B19 |
-| OpenMP Model Comparison | B20 |
-| MPI Model Comparison | B21 |
-| CPU Quick Live Demo | B22 |
-| CUDA Setup and Compilation | C1-C6 |
-| CUDA Normal Benchmark | C7-C8 |
-| CUDA Built-in Example | C9 |
-| CUDA Manual Input | C10 |
-| CUDA All Matrix Sizes | C11 |
-| CUDA Pivot Test | C12 |
-| CUDA Normal Model Comparison | C13 |
-| CUDA Real Dataset | C14-C16 |
-| CUDA Real Dataset Model Comparison | C17 |
-| CUDA Thread Configuration | C18 |
-| CUDA Quick Live Demo | C19 |
-| CPU Fresh Demo Folder | D2 |
-| CPU 3 Datasets | D3 |
-| CPU 100 Datasets | D4 |
-| CPU Model Comparison | D8-D10 |
-| CUDA 3 Datasets | D12 |
-| CUDA 100 Datasets | D13 |
-| Results and Graphs | Part E |

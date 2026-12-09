@@ -1,0 +1,5 @@
+implementation,workers,status,configurations
+CUDA,256,FAILED,13
+CUDA,256,SUCCESS,87
+Sequential,1,FAILED,13
+Sequential,1,SUCCESS,87
